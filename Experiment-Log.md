@@ -1,26 +1,45 @@
 # Experiment Log
 
-Create one row per meaningful run. Never overwrite prior results; correct them with a new entry and explanation.
+This page records the major experiments performed during the XMID-MQTT reproduction project.
 
-| Run ID | Date | Commit | Dataset/version | Method/config | Seed(s) | Result | Artifact link | Owner |
-|---|---|---|---|---|---|---|---|---|
-| EXP-001 | TBD | TBD | TBD | Dataset inspection | N/A | TBD | TBD | TBD |
+Experiments will be added as the team begins preprocessing the MQTT-IoT-IDS2020 Bi-flow dataset and testing the Random Forest intrusion detection classifier.
 
-## Run entry template
+## Experiment Runs
 
-### EXP-XXX — Short name
+| Run ID | Date | Team Member | Experiment | Dataset | Configuration | Result | Related Issue |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EXP-001 | TBD | TBD | TBD | MQTT-IoT-IDS2020 Bi-flow | TBD | TBD | TBD |
 
+## Experiment Entry Template
+
+### EXP-XXX — Experiment Name
+
+- **Date:**
+- **Team Member:**
 - **Objective:**
-- **Commit SHA:**
-- **Environment:**
-- **Dataset hash/version:**
+- **Dataset:**
+- **Preprocessing:**
+- **Model:** Random Forest
 - **Configuration:**
-- **Seed(s):**
-- **Command:**
-- **Raw artifact:**
-- **Metric output:**
-- **Interpretation:**
-- **Deviation/limitation:**
-- **Reviewer:**
+- **Results:**
+- **Notes / Observations:**
+- **Related Issue or Commit:**
 
-An experiment counts as evidence only when its code version, inputs, configuration, and outputs are traceable.
+## What Should Be Recorded
+
+A new experiment entry should be added when the team performs a meaningful test or model run, such as:
+
+- Testing a preprocessing method
+- Training the Random Forest classifier
+- Changing an important model configuration
+- Evaluating the classifier on testing data
+- Producing final evaluation metrics
+- Running the experiment used for comparison with XMID-MQTT
+
+Small debugging attempts do not need to be recorded as separate experiments.
+
+## Final Reproduction Run
+
+Once the team completes the final Random Forest experiment, the final run used for comparison with XMID-MQTT will be clearly identified here.
+
+The final results will also be documented on the **Results and Comparison** Wiki page.
