@@ -1,28 +1,33 @@
 # Research Paper and Claim
 
-**Status:** Pending team and instructor confirmation. Track selection in [issue #3](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/3).
+**Status:** Selected and finalized in the submitted capstone proposal.
 
-## Selection criteria
-
-- Recent, peer-reviewed IDS or cybersecurity paper
-- Accessible full text and sufficiently described method
-- Dataset obtainable under acceptable terms
-- Exact numerical claim that can be measured
-- Feasible compute and implementation scope for the semester
-
-## Record the approved choice
+## Selected Research Paper
 
 | Field | Value |
-|---|---|
-| Citation | TBD |
-| DOI / URL | TBD |
-| Publication year | TBD |
-| Dataset used by paper | TBD |
-| Exact table/figure/metric | TBD |
-| Published value | TBD |
-| Evaluation protocol | TBD |
-| Instructor approval date | TBD |
+| --- | --- |
+| Paper | XMID-MQTT |
+| Publication Year | 2025 |
+| Dataset Used | MQTT-IoT-IDS2020 Bi-flow |
+| Model | Random Forest |
+| Classification Type | Multiclass |
+| Target Metric | Multiclass Accuracy |
+| Published Value | 99.16% |
+| Related Issue | [Issue #3](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/3) |
 
-## Claim discipline
+## Reproduction Target
 
-Record the exact metric definition, class averaging method, data split, threshold, number of trials, and uncertainty reported by the paper. Do not substitute a nearby metric.
+The team's primary reproduction target is the **99.16% multiclass accuracy** reported for the Random Forest classifier in the XMID-MQTT paper using the MQTT-IoT-IDS2020 Bi-flow dataset.
+
+Our reproduced Random Forest results will be compared with this reported value to determine how closely we are able to reproduce the paper's findings.
+
+## Evaluation
+
+In addition to multiclass accuracy, the team will record the following evaluation results:
+
+- Precision
+- Recall
+- F-score
+- Confusion matrix
+
+Any differences between our reproduced results and the results reported in XMID-MQTT will be documented and discussed.
