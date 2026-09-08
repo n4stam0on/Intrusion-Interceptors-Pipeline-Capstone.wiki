@@ -1,30 +1,42 @@
 # Dataset and Access
 
-**Decision required:** repository documentation names **UNSW-NB15**, while team discussion named **MQTT-IoT-IDS2020**. Resolve this in [issue #2](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/2) before downstream experiments.
+**Status:** The team selected the **MQTT-IoT-IDS2020 Bi-flow dataset** for the XMID-MQTT reproduction project. The previous UNSW-NB15 reference has been resolved.
 
-## Approved dataset record
+Dataset loading and verification are currently being completed in [Issue #1](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/1).
+
+## Dataset Record
 
 | Field | Value |
-|---|---|
-| Dataset | TBD |
-| Official source | TBD |
-| Version / release | TBD |
-| Download date | TBD |
-| License / terms | TBD |
-| Integrity hashes | TBD |
-| Target column | TBD |
-| Class mapping | TBD |
-| Expected files and sizes | TBD |
+| --- | --- |
+| Dataset | MQTT-IoT-IDS2020 |
+| Dataset Format | Bi-flow |
+| Used By | XMID-MQTT |
+| Classification | Multiclass intrusion detection |
+| Official Source | To be documented during dataset verification |
+| Version / Release | To be verified |
+| Download Date | To be recorded |
+| Target Column | To be verified from dataset |
+| Class Mapping | To be documented during dataset inspection |
 
-## Validation checklist
+## Dataset Verification
 
-- [ ] Download only from the approved source
-- [ ] Record hashes and file inventory
-- [ ] Inspect schema, missing values, duplicates, and class counts
-- [ ] Document exclusions and transformations
-- [ ] Prevent raw or restricted data from being committed
-- [ ] Run the dataset inspection script from pull request #5
+The team will verify the dataset before beginning model implementation.
 
-## Data handling
+- [ ] Confirm the required Bi-flow files
+- [ ] Verify that the dataset loads successfully
+- [ ] Inspect the available columns and class labels
+- [ ] Check for missing or unusable data
+- [ ] Document the target column and class mapping
+- [ ] Document any preprocessing requirements
+- [ ] Update this page with verified dataset information
 
-Keep large/raw data outside Git. Commit only instructions, schemas, small safe samples where permitted, and derived aggregate evidence.
+## Data Handling
+
+Large raw dataset files should not be committed directly to the GitHub repository. The repository will contain the code, documentation, and instructions needed to access and use the dataset.
+
+Dataset-specific information will be updated as Issue #1 is completed.
+
+## Related Issues
+
+- [Issue #1 – Dataset Loading and Verification](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/1)
+- [Issue #2 – Dataset Mismatch Resolution](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/2) — Completed
