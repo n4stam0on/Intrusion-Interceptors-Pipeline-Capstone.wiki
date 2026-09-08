@@ -1,19 +1,35 @@
 # Contribution Summary
 
-The instructor-approved team size is **four members**. Update this page weekly; do not wait until the final week.
+The Intrusion Interceptors team consists of four members. Individual contributions will be documented throughout the capstone project to show each team member's participation.
 
-| Member | GitHub username | Issues | Pull requests / commits | Experiments | Writing/review | Presentation |
-|---|---|---|---|---|---|---|
-| Member 1 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 2 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 3 | TBD | TBD | TBD | TBD | TBD | TBD |
-| Member 4 | TBD | TBD | TBD | TBD | TBD | TBD |
+Detailed contributions are recorded in the repository's `CONTRIBUTIONS.md` file.
 
-## Evidence rules
+## Team Contribution Summary
 
-- Link work to issues, commits, pull requests, experiment entries, Wiki revisions, or presentation artifacts.
-- Separate authorship from review.
-- Record pair work for both people with distinct responsibilities.
-- Verify the final table with all four members before submission.
+| Team Member | GitHub Username | Primary Role | Major Contributions |
+| --- | --- | --- | --- |
+| Nastassja Monreal | n4stam0on | To be finalized | GitHub project organization, issue and milestone cleanup, Wiki organization and documentation updates |
+| Mia Gonzalez | msgonza4 | To be finalized | To be updated |
+| Kien Nguyen | mvpmvpmvpmvpmvp | To be finalized | To be updated |
+| Yassin Khodir | yassinkhodir | To be finalized | To be updated |
 
-Track completion in [issue #13](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/13).
+## Contribution Tracking
+
+Throughout the project, team contributions will be tracked using:
+
+- GitHub issues
+- GitHub commits
+- `CONTRIBUTIONS.md`
+- Experiment Log entries
+- Wiki updates
+- Presentation and demonstration work
+
+The contribution summary will be updated as major portions of the project are completed.
+
+## Final Review
+
+Before the final submission, the team will review the contribution records to make sure each member's work is accurately represented.
+
+## Related Issue
+
+[Issue #13 – Track individual team member contributions](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/13)
