@@ -1,8 +1,16 @@
 # Intrusion Interceptors Capstone Wiki
 
-This Wiki is the technical record for the four-member CIS 3370 research-paper reproduction capstone.
+This Wiki serves as the technical record for the four-member CIS 3370 Intrusion Detection Systems capstone project.
 
-> **Current decision gate:** confirm the final dataset and selected paper before model-specific implementation. The repository currently references UNSW-NB15 while team discussion referenced MQTT-IoT-IDS2020; track the decision in [issue #2](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/2).
+> **Current Project:** The team will reproduce the XMID-MQTT intrusion detection experiment using the MQTT-IoT-IDS2020 Bi-flow dataset and compare our Random Forest results with the paper's reported 99.16% multiclass accuracy.
+
+## Project Status
+
+- Capstone proposal completed and submitted
+- XMID-MQTT research paper selected
+- MQTT-IoT-IDS2020 Bi-flow dataset selected
+- Reproduction target confirmed: 99.16% Random Forest multiclass accuracy
+- Dataset loading and verification currently in progress
 
 ## Navigation
 
@@ -16,14 +24,13 @@ This Wiki is the technical record for the four-member CIS 3370 research-paper re
 - [Risks and Instructor Questions](Risks-and-Instructor-Questions)
 - [Contribution Summary](Contribution-Summary)
 
-## Key links
+## Key Links
 
 - [Repository](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone)
 - [Issues](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues)
 - [Milestones](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/milestones)
-- [Capstone Project board](https://github.com/users/mvpmvpmvpmvpmvp/projects/3)
-- [Open setup pull request #5](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/5)
+- [Capstone Project Board](https://github.com/users/mvpmvpmvpmvpmvp/projects/3)
 
-## Working rule
+## Documentation Guidelines
 
-Every claimed result must link to its paper source, configuration, command, seed, dataset version, and saved evidence. Do not replace unresolved facts with guesses.
+Project documentation should be updated as the team completes each stage of the pipeline. Results, dataset information, experiment settings, and implementation decisions should be recorded so the team's work can be clearly reviewed and reproduced.
