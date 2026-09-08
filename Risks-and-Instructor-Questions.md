@@ -1,20 +1,35 @@
 # Risks and Instructor Questions
 
-## Active risks
+This page tracks potential issues that could affect the completion of the capstone project and questions that may need clarification from the instructor.
 
-| Risk | Impact | Mitigation | Owner | Status |
-|---|---|---|---|---|
-| Dataset mismatch | Blocks paper alignment and preprocessing | Resolve with team/instructor in issue #2 | TBD | Open |
-| Paper code or hyperparameters unavailable | Reproduction may diverge | Choose a sufficiently documented paper; record assumptions | TBD | Open |
-| Data leakage | Invalidates results | Fit preprocessing on training data only; review split code | TBD | Open |
-| Compute/time limits | Delays experiments | Establish baseline early; scope trials explicitly | TBD | Open |
-| Uneven contribution evidence | Weakens team accountability | Assign issues/PRs and update contribution table weekly | TBD | Open |
+## Project Risks
 
-## Instructor questions
+| Risk | Possible Impact | Response / Mitigation | Status |
+| --- | --- | --- | --- |
+| Missing or unclear XMID-MQTT implementation details | Some parts of the experiment may not be reproduced exactly | Follow the information provided by the paper as closely as possible and document any assumptions or differences | Active |
+| Dataset loading or preprocessing problems | Could delay implementation of the Random Forest classifier | Verify the MQTT-IoT-IDS2020 Bi-flow dataset before beginning model implementation | Active |
+| Reproduced accuracy differs from 99.16% | Our results may not exactly match the published result | Record the reproduced result and investigate possible differences in preprocessing, configuration, or experiment setup | Active |
+| Limited project time | Implementation or documentation could fall behind schedule | Use GitHub issues and milestones to divide work and monitor progress | Active |
+| Uneven team contributions | Some members may complete substantially more work than others | Track individual work through GitHub issues, commits, and `CONTRIBUTIONS.md` | Active |
 
-1. Which dataset is approved: UNSW-NB15 or MQTT-IoT-IDS2020?
-2. Is the selected paper and exact claim acceptable for reproduction?
-3. What presentation duration and submission format should the team target?
-4. Are there restrictions on external compute or pretrained models?
+## Resolved Decisions
 
-Record each answer with its date and the resulting decision.
+| Decision | Resolution |
+| --- | --- |
+| Dataset selection | MQTT-IoT-IDS2020 Bi-flow |
+| Research paper | XMID-MQTT |
+| Model | Random Forest |
+| Reproduction target | 99.16% multiclass accuracy |
+| Capstone proposal | Completed and submitted |
+
+## Instructor Questions
+
+Questions should be added here when the team encounters something that requires instructor clarification.
+
+Current questions that may need clarification include:
+
+1. What are the requirements and expected duration for the progress presentation?
+2. What are the requirements and expected duration for the final presentation and demonstration?
+3. Are there any additional deliverables required beyond the GitHub repository, Wiki, presentation, and demonstration?
+
+When an instructor question is answered, the answer and resulting project decision should be documented on this page.
