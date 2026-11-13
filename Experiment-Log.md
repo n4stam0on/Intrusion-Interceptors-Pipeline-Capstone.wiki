@@ -1,45 +1,52 @@
 # Experiment Log
 
-This page records the major experiments performed during the XMID-MQTT reproduction project.
-
-Experiments will be added as the team begins preprocessing the MQTT-IoT-IDS2020 Bi-flow dataset and testing the Random Forest intrusion detection classifier.
+This page records meaningful experiments for the XMID-MQTT reproduction. Detailed artifacts remain in the repository and the linked pull requests.
 
 ## Experiment Runs
 
-| Run ID | Date | Team Member | Experiment | Dataset | Configuration | Result | Related Issue |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| EXP-001 | TBD | TBD | TBD | MQTT-IoT-IDS2020 Bi-flow | TBD | TBD | TBD |
+| Run ID | Date | Owner | Experiment | Configuration | Result | Evidence |
+|---|---|---|---|---|---|---|
+| EXP-001 | Oct–Nov 2026 | Kien | Bi-flow preparation baseline | Five MQTT-IoT-IDS2020 scenario files; stratified 80/20; seed 42 | 95,120 train; 23,781 test; 27 features | PR #16 and PR #46 |
+| EXP-002 | Nov 2026 | Yassin | Random Forest baseline | 100 trees; seed 42; 27 features | 99.941129%; 23,767 / 23,781 correct | PR #45 |
+| EXP-003 | Nov 13, 2026 | Yassin | Clean-environment retraining | Fresh Python 3.11.9 environment; pinned lockfile | Reproduced all stored evaluation metrics | PR #45, REPRODUCIBILITY_TEST.md |
+| EXP-004 | Nov 2026 | Yassin | Port-feature sensitivity | Same holdout; remove source/destination ports; 25 features | 99.945335%; 13 errors | PR #45, docs/port-ablation.md |
+| EXP-005 | Nov 2026 | Yassin / Kien | Independent-traffic feasibility assessment | Inspect IP pairs and session/capture identifiers | Independent-session evaluation not supported by current identifiers | PR #45, docs/generalization-limitations.md |
+| EXP-006 | Nov 2026 | Kien | Two-run data handoff verification | Rebuild twice; verify hashes, labels, finite values, CSV/NPZ equality, duplicate separation | PASS; six regression tests pass | PR #46 |
 
-## Experiment Entry Template
+## Final Reproduction Candidate
 
-### EXP-XXX — Experiment Name
+EXP-002 is the current Random Forest reproduction candidate. It is still under review and must not be described as merged or final until PR #45 is approved.
 
-- **Date:**
-- **Team Member:**
-- **Objective:**
-- **Dataset:**
-- **Preprocessing:**
-- **Model:** Random Forest
-- **Configuration:**
-- **Results:**
-- **Notes / Observations:**
-- **Related Issue or Commit:**
+### Configuration
 
-## What Should Be Recorded
+- Paper: XMID-MQTT
+- Dataset: MQTT-IoT-IDS2020
+- Representation: Bi-flow
+- Classes: normal, scan_A, scan_sU, sparta, mqtt_bruteforce
+- Split: stratified 80/20
+- Training rows: 95,120
+- Testing rows: 23,781
+- Features: 27
+- Random Forest trees: 100
+- Random seed: 42
 
-A new experiment entry should be added when the team performs a meaningful test or model run, such as:
+### Result
 
-- Testing a preprocessing method
-- Training the Random Forest classifier
-- Changing an important model configuration
-- Evaluating the classifier on testing data
-- Producing final evaluation metrics
-- Running the experiment used for comparison with XMID-MQTT
+- Team accuracy: 99.941129%
+- Paper Random Forest Bi-flow comparison: 99.99%, Table 2
+- Difference: -0.048871 percentage points
 
-Small debugging attempts do not need to be recorded as separate experiments.
+The 99.16% Bi-flow result in Table 3 is Linear SVM and is not the comparison for EXP-002.
 
-## Final Reproduction Run
+## Interpretation Rules
 
-Once the team completes the final Random Forest experiment, the final run used for comparison with XMID-MQTT will be clearly identified here.
+- EXP-004 is exploratory because it compares alternatives on the same test set; it does not replace the baseline.
+- Clean retraining demonstrates repeatability with the same prepared data, not external generalization.
+- The random stratified split does not establish performance on independent networks, devices, or capture sessions.
+- IP removal, no scaling, seed 42, stratification, deduplication, and training-only constant-feature selection are documented team decisions or deviations.
 
-The final results will also be documented on the **Results and Comparison** Wiki page.
+## Adding Future Runs
+
+Record a new entry when the team changes preprocessing, model settings, evaluation data, or explanation method. Include the owner, exact configuration, result, commit or PR, and whether the run is exploratory or a final candidate.
+
+Related issues: #15, #27, #28, #31, #32, #37, and #38.
