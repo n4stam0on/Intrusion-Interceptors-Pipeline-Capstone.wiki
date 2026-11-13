@@ -1,53 +1,47 @@
 # Results and Comparison
 
-**Status:** XMID-MQTT reproduction target has been selected. Reproduced results are pending completion of the Random Forest experiment.
+**Status:** The Random Forest reproduction and explainability implementation are under review in PR #45. The values below describe that reviewed branch and are not yet merged into main.
 
 ## Primary Comparison
 
-The primary goal is to compare our reproduced Random Forest multiclass accuracy with the **99.16% multiclass accuracy** reported in XMID-MQTT.
+| Metric | XMID-MQTT paper | Team reproduction | Difference |
+|---|---:|---:|---:|
+| Random Forest Bi-flow accuracy | 99.99% (Table 2) | 99.941129% | -0.048871 percentage points |
+| Correct predictions | Not used for comparison | 23,767 / 23,781 | 14 errors |
 
-| Metric | XMID-MQTT Result | Our Result | Difference |
-| --- | ---: | ---: | ---: |
-| Random Forest Multiclass Accuracy | 99.16% | TBD | TBD |
+The 99.16% Bi-flow value in Table 3 belongs to Linear SVM. It must not be labeled as the paper's Random Forest result.
 
-## Supporting Metrics
+## Team Configuration
 
-The following results will also be recorded when the Random Forest experiment is completed:
+| Item | Value |
+|---|---|
+| Dataset | MQTT-IoT-IDS2020 |
+| Representation | Bi-flow |
+| Classes | normal, scan_A, scan_sU, sparta, mqtt_bruteforce |
+| Training rows | 95,120 |
+| Testing rows | 23,781 |
+| Features | 27 |
+| Split | Stratified 80/20 |
+| Split/model seed | 42 |
+| Random Forest trees | 100 |
 
-| Metric | Our Result |
-| --- | ---: |
-| Accuracy | TBD |
-| Precision | TBD |
-| Recall | TBD |
-| F-score | TBD |
-| Confusion Matrix | TBD |
+## Reproducibility
 
-Per-class results may also be included if they are produced during evaluation.
+A clean Python 3.11.9 environment reproduced the stored model metrics exactly using the same prepared arrays and fixed settings. This demonstrates repeatability of the current within-dataset experiment; it does not prove byte-for-byte model identity or independent-network generalization.
 
-## Comparison
+## Additional Evaluation
 
-Once the experiment is completed, the team will evaluate how closely our Random Forest results match the result reported in XMID-MQTT.
+- Classification report and confusion matrix are included in PR #45.
+- SHAP outputs describe global/feature-level behavior.
+- LIME outputs explain selected individual predictions.
+- Removing source and destination port features produced 99.945335% versus the 99.941129% baseline. The one-error difference is exploratory and does not justify changing the baseline based on the same holdout set.
 
-The comparison will consider:
+## Interpretation
 
-- Whether the same MQTT-IoT-IDS2020 Bi-flow data was used
-- Whether the preprocessing and class labels match the paper as closely as possible
-- Whether the Random Forest configuration matches the settings provided by the paper
-- The difference between our multiclass accuracy and the reported 99.16%
-- Any assumptions or changes required because of missing or unclear information in the paper
+The team result is very close to the paper's reported Random Forest Bi-flow accuracy. However, the preprocessing is not an exact copy of Section 4.2: the team baseline removes IP fields and does not apply Min-Max scaling. These differences, along with seed 42, stratification, deduplication, and training-only constant-feature selection, must be reported as team decisions.
 
-## Results Discussion
+## Limitation
 
-To be completed after the final experiment.
+The current test split is random and stratified. It does not establish generalization to independent devices, capture sessions, or networks. Additional independent traffic or reliable session identifiers would be required for that claim.
 
-The team will explain whether the reproduced result was similar to or different from the XMID-MQTT result and discuss possible reasons for any difference.
-
-## Conclusion
-
-To be completed after the final experiment.
-
-The final conclusion will state whether the team was able to reproduce a result comparable to the **99.16% Random Forest multiclass accuracy** reported in XMID-MQTT.
-
-## Related Issue
-
-[Issue #15 – Compare our Random Forest results with XMID-MQTT](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/15)
+Evidence: [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45), [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46), and [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47). Related issue: #15.
