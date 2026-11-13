@@ -5,29 +5,34 @@
 ## Selected Research Paper
 
 | Field | Value |
-| --- | --- |
+|---|---|
 | Paper | XMID-MQTT |
 | Publication Year | 2025 |
-| Dataset Used | MQTT-IoT-IDS2020 Bi-flow |
+| Dataset | MQTT-IoT-IDS2020 |
+| Representation | Bi-flow |
 | Model | Random Forest |
-| Classification Type | Multiclass |
-| Target Metric | Multiclass Accuracy |
-| Published Value | 99.16% |
-| Related Issue | [Issue #3](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/3) |
+| Classification | Multiclass |
+| Paper comparison | 99.99% Random Forest Bi-flow accuracy, Table 2 |
+| Explainability | SHAP and LIME |
+
+## Correct Result Mapping
+
+| Published value | Model | Representation | Role in this project |
+|---:|---|---|---|
+| 99.99% | Random Forest | Bi-flow | Primary paper comparison |
+| 99.16% | Linear SVM | Bi-flow | Context only; not the Random Forest target |
+| 99.9411% | Team Random Forest implementation | Bi-flow | Reproduced result currently under review in PR #45 |
 
 ## Reproduction Target
 
-The team's primary reproduction target is the **99.16% multiclass accuracy** reported for the Random Forest classifier in the XMID-MQTT paper using the MQTT-IoT-IDS2020 Bi-flow dataset.
-
-Our reproduced Random Forest results will be compared with this reported value to determine how closely we are able to reproduce the paper's findings.
+The team is reproducing the Random Forest Bi-flow experiment and comparing the implementation with the paper's **99.99% Table 2 result**. The paper and team values must remain separate in the report and presentation.
 
 ## Evaluation
 
-In addition to multiclass accuracy, the team will record the following evaluation results:
+The team records accuracy, precision, recall, F1 score, a classification report, and a confusion matrix. SHAP provides global/feature-level model interpretation, while LIME provides local explanations for selected predictions.
 
-- Precision
-- Recall
-- F-score
-- Confusion matrix
+## Fidelity Rule
 
-Any differences between our reproduced results and the results reported in XMID-MQTT will be documented and discussed.
+If the paper does not state a preprocessing choice, seed, split implementation detail, or model hyperparameter, it must be documented as a team choice instead of being attributed to XMID-MQTT.
+
+Related work: issues #3, #15, #20, and #29; PRs #45 and #47.
