@@ -1,42 +1,59 @@
 # Dataset and Access
 
-**Status:** The team selected the **MQTT-IoT-IDS2020 Bi-flow dataset** for the XMID-MQTT reproduction project. The previous UNSW-NB15 reference has been resolved.
-
-Dataset loading and verification are currently being completed in [Issue #1](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/1).
+**Status:** MQTT-IoT-IDS2020 Bi-flow files have been selected, loaded, and verified for the team baseline. Final leakage-safe verification remains under review in PR #46.
 
 ## Dataset Record
 
 | Field | Value |
-| --- | --- |
+|---|---|
 | Dataset | MQTT-IoT-IDS2020 |
-| Dataset Format | Bi-flow |
-| Used By | XMID-MQTT |
-| Classification | Multiclass intrusion detection |
-| Official Source | To be documented during dataset verification |
-| Version / Release | To be verified |
-| Download Date | To be recorded |
-| Target Column | To be verified from dataset |
-| Class Mapping | To be documented during dataset inspection |
+| Representation | Bi-flow |
+| Used by | XMID-MQTT |
+| Task | Five-class intrusion detection |
+| Official record | [University of Strathclyde](https://pureportal.strath.ac.uk/en/datasets/mqtt-iot-ids2020-mqtt-internet-of-things-intrusion-detection-data/) |
+| IEEE DataPort DOI | [10.21227/bhxy-ep04](https://doi.org/10.21227/bhxy-ep04) |
+| License | CC BY 4.0 |
+| Companion code | [AbertayMachineLearningGroup/MQTT_ML](https://github.com/AbertayMachineLearningGroup/MQTT_ML) |
+| Verified team mirror | [Kaggle mirror](https://www.kaggle.com/datasets/ogunyemioluwapelumi/mqtt-iot-ids2020-private) |
 
-## Dataset Verification
+The official record is authoritative for provenance and licensing. A mirror is only an alternate host and must be checked against the verified inventory and hashes.
 
-The team will verify the dataset before beginning model implementation.
+## Required Bi-flow Files
 
-- [ ] Confirm the required Bi-flow files
-- [ ] Verify that the dataset loads successfully
-- [ ] Inspect the available columns and class labels
-- [ ] Check for missing or unusable data
-- [ ] Document the target column and class mapping
-- [ ] Document any preprocessing requirements
-- [ ] Update this page with verified dataset information
+| File | Row selection | Assigned class |
+|---|---|---|
+| `biflow_normal.csv` | `is_attack == 0` | normal |
+| `biflow_scan_A.csv` | `is_attack == 1` | scan_A |
+| `biflow_scan_sU.csv` | `is_attack == 1` | scan_sU |
+| `biflow_sparta.csv` | `is_attack == 1` | sparta |
+| `biflow_mqtt_bruteforce.csv` | `is_attack == 1` | mqtt_bruteforce |
 
-## Data Handling
+## Verified Inventory
 
-Large raw dataset files should not be committed directly to the GitHub repository. The repository will contain the code, documentation, and instructions needed to access and use the dataset.
+| File | Raw rows | Selected rows |
+|---|---:|---:|
+| biflow_normal.csv | 86,008 | 86,008 |
+| biflow_scan_A.csv | 25,693 | 19,907 |
+| biflow_scan_sU.csv | 39,664 | 22,434 |
+| biflow_sparta.csv | 91,318 | 14,116 |
+| biflow_mqtt_bruteforce.csv | 16,696 | 14,544 |
 
-Dataset-specific information will be updated as Issue #1 is completed.
+- Raw total: 259,379 rows; 32 columns per file
+- Rows selected for the five scenarios: 157,009
+- Records after identifier removal and within-class feature deduplication: 118,901
+- Final split: 95,120 training and 23,781 testing records
+- Final baseline: 27 features
 
-## Related Issues
+The binary `is_attack` field is used only to select scenario rows and is then removed from model inputs to prevent direct target leakage.
 
-- [Issue #1 – Dataset Loading and Verification](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/1)
-- [Issue #2 – Dataset Mismatch Resolution](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/2) — Completed
+## Local Storage
+
+Place the five CSVs in `data/raw/kaggle-replication/`. Raw CSVs and generated files under `data/processed/` must not be committed.
+
+Detailed hashes and verification evidence are in `docs/dataset-verification.md` on the repository. Expanded access documentation is under review in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47).
+
+## Related Work
+
+- PR #46 — final data handoff verification
+- PR #47 — dataset access and methodology documentation
+- Issues #1, #18, #21, #31, and #37
