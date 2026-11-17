@@ -54,7 +54,7 @@ Split: stratified 80/20, seed 42. In #46, constant-feature selection uses **trai
 
 The **27 features** cover forward/backward packet counts, inter-arrival times, packet lengths, byte counts, TCP flag counts and source/destination ports. Ordered names/dtypes are in the verification JSON. Ports remain identifier-like numeric inputs. Removing IPs and duplicates addresses specific risks; it does not prove all capture-specific shortcuts are absent.
 
-The RF is called the team's baseline. A distinct simple reference baseline scored before the paper method has not been established by the reviewed evidence. If added now, document its retrospective chronology honestly.
+The RF is called the team's baseline. On November 17 a separate training-majority reference was implemented and executed **retrospectively, after the RF result was known**. It does not establish a before-method experiment. See [reference evidence in #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/5f480fd6c9aae0544ce340d138724259fc8feeb2/results/reference_baseline/README.md).
 
 ## 4. Verification and environments
 
@@ -84,6 +84,19 @@ Sources: [#46 data reports and demo guide](https://github.com/n4stam0on/Intrusio
 | Macro precision / recall / F1 | Not asserted here | 0.999551 / 0.999323 / 0.999437 | Equal class weighting |
 | Weighted precision / recall / F1 | Not asserted here | 0.999411 / 0.999411 / 0.999411 | Weighted by test support |
 
+### Simple reference, added retrospectively November 17
+
+`DummyClassifier(strategy="most_frequent")` chose normal from training labels
+only (68,806 of 95,120). On the same hash-verified holdout it scored **72.335057%
+(17,202/23,781)**, macro F1 **0.167894**, weighted F1 **0.607231**, and **zero
+recall for each attack class**. Thus a moderately high accuracy can coexist with
+no attack detection. All six logical array/name hashes matched #46's recorded
+source report. JSON and labeled CSVs are saved in #48. Wrong class order and
+mismatched hashes were rejected before writing outputs. This is Kien/Codex
+author-side evidence, not Mia's independent acceptance or new RF training.
+The raw-file normal ratio of 72.63% is a different population and must not be
+reported as held-out reference accuracy.
+
 Per-class values agree with Mia's [evaluation document in #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/6c884a068badc57ebe3ab02197a688f8188e818e/results/random_forest/baseline_evaluation.md). Precision/recall/F1/support were cross-checked against the stored handoff matrix during this update; no new training is claimed.
 
 | Class | Precision | Recall (sensitivity) | F1 | Test support |
@@ -108,7 +121,7 @@ Transcribed from [the November 5 handoff JSON in #46](https://github.com/n4stam0
 
 Total: 23,781; diagonal: 23,767. All 14 errors are between normal and MQTT brute-force. Perfect scan/Sparta scores apply only to this holdout.
 
-**Class-order issue:** #48's plan lists `normal, sparta, scan_sU, scan_A, mqtt_bruteforce`; preprocessing IDs, LIME configuration and the handoff matrix use **`normal, scan_A, scan_sU, sparta, mqtt_bruteforce`**. Read names from the data/model or explicitly reorder both axes together. Never apply alternate labels to the unchanged matrix. #45 prints the matrix but does not save a labeled final artifact; #48 acknowledges that gap. Save final matrix, predictions and per-class report together, with one-vs-rest specificity if required by the final evaluation plan.
+**Class-order issue fixed in #48 on November 17:** [commit 5f480fd](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/commit/5f480fd6c9aae0544ce340d138724259fc8feeb2) replaces the alternate order with **`0 normal, 1 scan_A, 2 scan_sU, 3 sparta, 4 mqtt_bruteforce`**, matching preprocessing, LIME and the stored handoff matrix. Read names from data/model or explicitly reorder both axes together; never apply alternate labels to unchanged values. The fix is under review, not merged. #45 prints the RF matrix but does not save a labeled final artifact. Save final RF matrix, predictions and per-class report together; specificity is one-vs-rest. The newly saved reference-classifier CSV is not a substitute for final RF outputs.
 
 ## 6. Explainability and exploratory work
 
@@ -136,8 +149,9 @@ The [dataset demo guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pip
 
 - [ ] Independent teammate completes #46 with source commit, versions, six-test log, raw checksums, counts and logical hashes; reviewer records approval.
 - [ ] Merge #46 first; update/review #45 and rerun with final arrays; review/integrate #47/#48, preserving authorship/leakage controls.
-- [ ] Save final labeled confusion matrix, prediction/per-class outputs, environment and model/data identifiers; reconcile #48 class order.
-- [ ] Identify/score the separate simple reference baseline; document chronology honestly.
+- [x] Correct #48's class mapping and add explicit labeling/reordering rules (under review).
+- [x] Implement/score the separate simple reference and save hash-linked evidence, explicitly retrospective (under review).
+- [ ] Save final RF labeled confusion matrix, prediction/per-class outputs, environment and model/data identifiers after integration.
 - [ ] Review SHAP/LIME cases and regenerate against the final integrated model.
 - [ ] Compare official-source contents or retain an explicit provenance limitation accepted by team/instructor.
 - [ ] Record the final clean-checkout run and synchronize all Wiki results to its commit.
@@ -156,4 +170,4 @@ The [course hub](https://uiwcyber.github.io/cis3370-public/course-hub.html#capst
 
 This is an evidence summary, not agreed point credit or final member sign-off. See [Contribution Summary](Contribution-Summary) and `CONTRIBUTIONS.md`.
 
-Reviewed heads: **#45 `371aff13431f58a675824a8d713f8056411a27de`**, **#46 `6f1f40fb335182ef122ceca578c2d11e07a6e1e9`**, **#47 `c9f3fffd55724a42e905bd04c1267fa28d4394f0`**, **#48 `6c884a068badc57ebe3ab02197a688f8188e818e`**. Pinned evidence links preserve the snapshot. [Live PRs](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pulls) show subsequent status.
+Reviewed heads: **#45 `371aff13431f58a675824a8d713f8056411a27de`**, **#46 `6f1f40fb335182ef122ceca578c2d11e07a6e1e9`**, **#47 `c9f3fffd55724a42e905bd04c1267fa28d4394f0`**, **#48 `5f480fd6c9aae0544ce340d138724259fc8feeb2`**. The original #48 RF evaluation document is pinned at its earlier `6c884a0` snapshot; the class-order/reference update is pinned separately. [Live PRs](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pulls) show subsequent status.

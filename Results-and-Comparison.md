@@ -2,7 +2,7 @@
 
 **Status:** The Random Forest reproduction and explainability implementation are under review in PR #45. The values below describe that reviewed branch and are not yet merged into main.
 
-See the [consolidated reproduction report](Reproduction-Report) for the November 17 evidence snapshot, per-class metrics, supplementary handoff matrix, class-order discrepancy and remaining acceptance gates. Mia's evaluation deliverables are under review in #48.
+See the [consolidated reproduction report](Reproduction-Report) for the November 17 evidence snapshot, per-class metrics, supplementary handoff matrix, corrected class order and remaining acceptance gates. Mia's evaluation deliverables and Kien's follow-up corrections/reference are under review in #48.
 
 ## Primary Comparison
 
@@ -32,6 +32,8 @@ The 99.16% Bi-flow value in Table 3 belongs to Linear SVM. It must not be labele
 The model author's November 13 record reports that a clean Python 3.11.9 environment reproduced the stored model metrics using the same prepared arrays and fixed settings. A separate author-side data handoff rerun records the same accuracy. This supports repeatability of the within-dataset experiment; it is not independent teammate acceptance, byte-for-byte model identity, an integrated final clean-checkout run, or independent-network generalization.
 
 ## Additional Evaluation
+
+- The retrospective training-majority reference in #48 scores **72.335057%**, macro F1 **0.167894** and zero attack recall on the same hash-verified holdout. It was run after RF, not before. JSON/labeled CSVs and provenance are saved in `results/reference_baseline/`.
 
 - PR #45 prints classification metrics and a confusion matrix; its saved metrics JSON contains accuracy/configuration, not a saved labeled matrix. PR #48 adds per-class tables and acknowledges the missing final matrix artifact. PR #46 contains a supplementary author-side handoff matrix, reproduced with explicit provenance in the consolidated report; final integrated outputs still need saving.
 - SHAP outputs describe global/feature-level behavior.

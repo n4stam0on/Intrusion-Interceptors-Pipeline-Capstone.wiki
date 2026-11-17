@@ -18,6 +18,13 @@ Mia's November 16 independent verification attempt was blocked before tests by W
 
 ## Final Reproduction Candidate
 
+**EXP-008 — November 17, 2026, Kien/Codex author-side:** retrospectively ran
+training-only majority selection on #46's hash-verified prepared arrays. Result:
+17,202/23,781 = **72.335057%**, macro F1 0.167894, zero recall for all attack
+classes. Evidence: #48, `results/reference_baseline/metrics.json`, labeled CSVs
+and `src/evaluate_reference_baseline.py`. This run occurred after the RF result
+was known; it does not establish a before-method baseline or independent review.
+
 EXP-002 is the current Random Forest reproduction candidate. It is still under review and must not be described as merged or final until PR #45 is approved.
 
 ### Configuration
