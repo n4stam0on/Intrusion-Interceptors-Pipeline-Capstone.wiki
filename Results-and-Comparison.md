@@ -2,6 +2,8 @@
 
 **Status:** The Random Forest reproduction and explainability implementation are under review in PR #45. The values below describe that reviewed branch and are not yet merged into main.
 
+See the [consolidated reproduction report](Reproduction-Report) for the November 17 evidence snapshot, per-class metrics, supplementary handoff matrix, class-order discrepancy and remaining acceptance gates. Mia's evaluation deliverables are under review in #48.
+
 ## Primary Comparison
 
 | Metric | XMID-MQTT paper | Team reproduction | Difference |
@@ -27,11 +29,11 @@ The 99.16% Bi-flow value in Table 3 belongs to Linear SVM. It must not be labele
 
 ## Reproducibility
 
-A clean Python 3.11.9 environment reproduced the stored model metrics exactly using the same prepared arrays and fixed settings. This demonstrates repeatability of the current within-dataset experiment; it does not prove byte-for-byte model identity or independent-network generalization.
+The model author's November 13 record reports that a clean Python 3.11.9 environment reproduced the stored model metrics using the same prepared arrays and fixed settings. A separate author-side data handoff rerun records the same accuracy. This supports repeatability of the within-dataset experiment; it is not independent teammate acceptance, byte-for-byte model identity, an integrated final clean-checkout run, or independent-network generalization.
 
 ## Additional Evaluation
 
-- Classification report and confusion matrix are included in PR #45.
+- PR #45 prints classification metrics and a confusion matrix; its saved metrics JSON contains accuracy/configuration, not a saved labeled matrix. PR #48 adds per-class tables and acknowledges the missing final matrix artifact. PR #46 contains a supplementary author-side handoff matrix, reproduced with explicit provenance in the consolidated report; final integrated outputs still need saving.
 - SHAP outputs describe global/feature-level behavior.
 - LIME outputs explain selected individual predictions.
 - Removing source and destination port features produced 99.945335% versus the 99.941129% baseline. The one-error difference is exploratory and does not justify changing the baseline based on the same holdout set.

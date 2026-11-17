@@ -8,7 +8,7 @@ The Intrusion Interceptors team uses individual commits. Credit follows the pers
 |---|---|---|---|
 | Nastassja Monreal | n4stam0on | Project Coordinator and Documentation Lead | Repository/project organization; issue and milestone coordination; dataset/paper scope corrections; Wiki synchronization; dataset-access, environment, preprocessing-decision, methodology, and README documentation in PR #47 |
 | Kien Nguyen | mvpmvpmvpmvpmvp | Dataset and Preprocessing Lead | Dataset inspection and verification; five-file Bi-flow validation; preprocessing pipeline; leakage controls; 80/20 split; regression tests; final handoff verification and training-only constant-feature correction in PRs #5, #16, and #46 |
-| Mia Gonzalez | msgonza4 | Evaluation and Results Lead | Evaluation/results role assigned; detailed repository contribution entries have not yet been recorded in `CONTRIBUTIONS.md` |
+| Mia Gonzalez | msgonza4 | Evaluation and Results Lead | Evaluation plan, baseline/per-class results and dashboard deliverables in open PR #48; documented Windows App Control-blocked independent review attempt on #46, not a successful verification |
 | Yassin Khodir | YassinKhodir | Model Implementation Lead | Random Forest training/evaluation; 99.9411% reproduced result; clean-environment retraining; SHAP and LIME outputs; port ablation; generalization assessment in PR #45 |
 
 ## Current Documentation Work
@@ -33,9 +33,13 @@ Seven Wiki pages were synchronized on November 13, 2026 to correct the Random Fo
 
 ## Remaining Contribution Records
 
-- Correct older `CONTRIBUTIONS.md` entries that still describe 99.16% as the Random Forest target.
-- Add Mia's dated evaluation entries when evidence is available.
+- Updated four-member contribution records are present in open PR #47; review and integrate those records rather than treating them as already merged.
+- Mia's #48 evaluation deliverables and blocked #46 attempt are now recorded in this Wiki; final individual confirmation remains outstanding.
 - Add final presentation, clean-checkout, review, and demonstration work after completion.
 - Perform a final audit before submission.
 
-Related issue: #13. Related pull requests: #45, #46, and #47.
+## November 17 report update
+
+Kien's Wiki update consolidates the [Reproduction Report](Reproduction-Report), pins supporting artifacts, cross-checks the stored matrix totals/per-class metrics, distinguishes author-side checks from independent acceptance, and records the evaluation-plan class-order inconsistency. It adds no new model run or teammate verification claim.
+
+Related issue: #13. Related pull requests: #45, #46, #47, and #48.

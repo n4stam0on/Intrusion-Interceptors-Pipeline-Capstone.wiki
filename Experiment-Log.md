@@ -12,6 +12,9 @@ This page records meaningful experiments for the XMID-MQTT reproduction. Detaile
 | EXP-004 | Nov 2026 | Yassin | Port-feature sensitivity | Same holdout; remove source/destination ports; 25 features | 99.945335%; 13 errors | PR #45, docs/port-ablation.md |
 | EXP-005 | Nov 2026 | Yassin / Kien | Independent-traffic feasibility assessment | Inspect IP pairs and session/capture identifiers | Independent-session evaluation not supported by current identifiers | PR #45, docs/generalization-limitations.md |
 | EXP-006 | Nov 2026 | Kien | Two-run data handoff verification | Rebuild twice; verify hashes, labels, finite values, CSV/NPZ equality, duplicate separation | PASS; six regression tests pass | PR #46 |
+| EXP-007 | Nov 17, 2026 | Codex / Kien author-side check | Reviewer-notebook Python-cell execution | Current-at-execution #46 commit `76fe0b1`; Windows Python 3.12.10; recorded data constraints; public mirror hashes | Six tests pass; real-data verifier PASS; 95,120/23,781/27; six logical hashes match; no independent acceptance or actual Colab download-UI claim | PR #46, results/reviewer-notebook-author-check.md |
+
+Mia's November 16 independent verification attempt was blocked before tests by Windows App Control during Pandas import. It is recorded as blocked, not as a failed experiment or a passing review. The coordinator's separate Linux AI unit-test check had no raw files and did not validate real-data counts/hashes. See the [Reproduction Report](Reproduction-Report) for the full evidence ledger and outstanding independent gate.
 
 ## Final Reproduction Candidate
 

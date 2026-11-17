@@ -2,6 +2,8 @@
 
 ## Approved Pipeline
 
+This describes the intended integrated baseline. Its implementation is distributed across open #45/#46; training-only selection is under review, not yet merged into main. See the [Reproduction Report](Reproduction-Report) for evidence boundaries and reproducibility steps.
+
 **XMID-MQTT → MQTT-IoT-IDS2020 → Bi-flow → preprocessing → 80/20 split → Random Forest → evaluation → compare with Table 2 → SHAP/LIME**
 
 1. Load the five MQTT-IoT-IDS2020 Bi-flow scenario files.

@@ -15,6 +15,8 @@ The **99.16% Bi-flow** value in Table 3 belongs to **Linear SVM**, not Random Fo
 - Random Forest, evaluation, SHAP, and LIME are under review in [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45)
 - Dataset, environment, preprocessing-decision, and methodology documentation are under review in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47)
 - Current team Random Forest result under review: **99.9411%**
+- Evaluation plan, baseline report and dashboard deliverables are under review in [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48)
+- [Consolidated reproduction report](Reproduction-Report) updated November 17: author-side verification recorded; independent teammate full-data check and final integration remain pending
 
 ## Reproduction Scope
 
@@ -24,6 +26,7 @@ UNSW-NB15, Packet, and Uni-flow are outside the approved experiment.
 
 ## Navigation
 
+- [Reproduction Report — consolidated evidence and remaining acceptance gates](Reproduction-Report)
 - [Project Overview](Project-Overview)
 - [Research Paper and Claim](Research-Paper-and-Claim)
 - [Dataset and Access](Dataset-and-Access)
