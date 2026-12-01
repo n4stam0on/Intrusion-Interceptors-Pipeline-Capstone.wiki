@@ -1,4 +1,6 @@
-> **December 1:** [Current reproduction report](Reproduction-Report), [review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54), and [remaining work](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/submission-readiness.md). Final slot: **December 3, 3:20 PM, G014; 20 minutes including setup/Q&A/disconnect.**
+> **Latest integrated checkpoint:** PRs #45–#54 are merged. Main c31d10d passed 12 tests; the clean Windows recording at source 6bdf5cb took 97.969 seconds excluding installation. [Canonical report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/final-reproduction-report.md). Historical ten-test snapshots below retain their original source/date. Current human review, export and rehearsal gates remain open.
+
+> **December 1:** [Current reproduction report](Reproduction-Report), [merged PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54), and [remaining work](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md). Final slot: **December 3, 3:20 PM, G014; 20 minutes including setup/Q&A/disconnect.**
 
 > **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
 
@@ -22,7 +24,7 @@ The **99.16% Bi-flow** value in Table 3 belongs to **Linear SVM**, not Random Fo
 - Dataset, environment, preprocessing-decision, and methodology documentation are merged in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47)
 - Recorded team Random Forest result: **99.9411%**
 - Evaluation plan, baseline report and dashboard deliverables are merged in [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48)
-- [Consolidated reproduction report](Reproduction-Report) updated November 17: author-side verification recorded; independent teammate full-data check and final integration remain pending
+- [Consolidated reproduction report](Reproduction-Report) updated December 1: PRs #53/#54 merged, clean Windows backup saved; independent teammate evidence and final human delivery checks remain pending
 
 ## Reproduction Scope
 
