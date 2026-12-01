@@ -8,7 +8,7 @@ This page tracks potential issues that could affect the completion of the capsto
 | --- | --- | --- | --- |
 | Missing or unclear XMID-MQTT implementation details | Some parts of the experiment may not be reproduced exactly | Follow the information provided by the paper as closely as possible and document any assumptions or differences | Active |
 | Dataset loading or preprocessing problems | Could delay implementation of the Random Forest classifier | Verify the MQTT-IoT-IDS2020 Bi-flow dataset before beginning model implementation | Active |
-| Reproduced accuracy differs from 99.16% | Our results may not exactly match the published result | Record the reproduced result and investigate possible differences in preprocessing, configuration, or experiment setup | Active |
+| Reproduced accuracy differs from 99.99% Random Forest Bi-flow (Table 2) | Our results may not exactly match the published result | Record the reproduced result and investigate possible differences in preprocessing, configuration, or experiment setup | Active |
 | Limited project time | Implementation or documentation could fall behind schedule | Use GitHub issues and milestones to divide work and monitor progress | Active |
 | Uneven team contributions | Some members may complete substantially more work than others | Track individual work through GitHub issues, commits, and `CONTRIBUTIONS.md` | Active |
 
@@ -19,7 +19,7 @@ This page tracks potential issues that could affect the completion of the capsto
 | Dataset selection | MQTT-IoT-IDS2020 Bi-flow |
 | Research paper | XMID-MQTT |
 | Model | Random Forest |
-| Reproduction target | 99.16% multiclass accuracy |
+| Reproduction target | 99.99% Random Forest Bi-flow accuracy, Table 2 |
 | Capstone proposal | Completed and submitted |
 
 ## Instructor Questions
