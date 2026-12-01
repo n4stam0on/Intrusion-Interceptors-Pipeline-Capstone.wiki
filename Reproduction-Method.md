@@ -1,8 +1,12 @@
+> **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
+
+[Current repository evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/model-completion.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md).
+
 # Reproduction Method
 
 ## Approved Pipeline
 
-This describes the intended integrated baseline. Its implementation is distributed across open #45/#46; training-only selection is under review, not yet merged into main. See the [Reproduction Report](Reproduction-Report) for evidence boundaries and reproducibility steps.
+This describes the integrated baseline. PRs #45/#46 are merged and preserve training-only feature selection. See the [Reproduction Report](Reproduction-Report) for evidence boundaries and reproducibility steps.
 
 **XMID-MQTT → MQTT-IoT-IDS2020 → Bi-flow → preprocessing → 80/20 split → Random Forest → evaluation → compare with Table 2 → SHAP/LIME**
 
@@ -38,7 +42,7 @@ This describes the intended integrated baseline. Its implementation is distribut
 - 95,120 training rows
 - 23,781 testing rows
 - 27 features
-- Team Random Forest accuracy under review: 99.9411% (23,767 / 23,781 correct)
+- Recorded team Random Forest accuracy: 99.9411% (23,767 / 23,781 correct)
 - Paper comparison: 99.99% Random Forest Bi-flow, Table 2
 
 The 99.16% Bi-flow value in Table 3 belongs to Linear SVM and is not the target for the Random Forest run.
