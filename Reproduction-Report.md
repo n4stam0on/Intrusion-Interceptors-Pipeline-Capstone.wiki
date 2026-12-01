@@ -1,3 +1,5 @@
+> **Coordinator alignment:** [PR #53 consolidated repository report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/53) remains the primary report source. [PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) is stacked on #53 and supplements it with clean Windows execution and the full-paper findings below. Review #53 first, then #54.
+
 > **Current December 1 report; final team review pending.** [PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) contains the Windows filename fix, recorded clean-checkout execution and source documents. The fix is proposed for review, not merged. Independent teammate evidence and final presentation/submission gates remain open. [Historical snapshots](Reproduction-Report-Historical-Snapshots) retain earlier dated status.
 
 # XMID-MQTT Random Forest Bi-flow reproduction report
