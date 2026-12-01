@@ -1,3 +1,7 @@
+> **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
+
+[Current repository evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/model-completion.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md).
+
 # Project Overview
 
 ## Goal
@@ -35,11 +39,11 @@ The paper's **99.16% Bi-flow** value in Table 3 is a Linear SVM result and is no
 - Split: 80/20
 - Model: Random Forest
 - Paper comparison: 99.99%, Table 2
-- Current team result under review: 99.9411%
+- Recorded team result: 99.9411%
 - Explainability: SHAP and LIME
 
 ## Definition of Success
 
 The project succeeds when another team member can reproduce the prepared data and Random Forest evaluation from a clean checkout, the model result is compared with the correct paper result, SHAP/LIME outputs are documented, and all deliberate departures from the paper are labeled as team decisions.
 
-Implementation work is currently under review in PRs [#45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45) and [#46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46). Documentation is under review in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47).
+Implementation work merged in PRs [#45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45) and [#46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46). Documentation merged in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47).
