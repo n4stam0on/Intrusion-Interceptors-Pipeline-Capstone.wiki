@@ -1,3 +1,7 @@
+> **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
+
+[Current repository evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/model-completion.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md).
+
 # Intrusion Interceptors Capstone Wiki
 
 This Wiki is the technical record for the four-member CIS 3370 Intrusion Detection Systems capstone project.
@@ -11,11 +15,11 @@ The **99.16% Bi-flow** value in Table 3 belongs to **Linear SVM**, not Random Fo
 - Capstone proposal and research selection completed
 - MQTT-IoT-IDS2020 Bi-flow dataset selected and verified
 - Baseline preprocessing produces 95,120 training rows, 23,781 testing rows, and 27 features
-- Final data verification is under review in [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46)
-- Random Forest, evaluation, SHAP, and LIME are under review in [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45)
-- Dataset, environment, preprocessing-decision, and methodology documentation are under review in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47)
-- Current team Random Forest result under review: **99.9411%**
-- Evaluation plan, baseline report and dashboard deliverables are under review in [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48)
+- Final data verification is merged in [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46)
+- Random Forest, evaluation, SHAP, and LIME are merged in [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45)
+- Dataset, environment, preprocessing-decision, and methodology documentation are merged in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47)
+- Recorded team Random Forest result: **99.9411%**
+- Evaluation plan, baseline report and dashboard deliverables are merged in [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48)
 - [Consolidated reproduction report](Reproduction-Report) updated November 17: author-side verification recorded; independent teammate full-data check and final integration remain pending
 
 ## Reproduction Scope
