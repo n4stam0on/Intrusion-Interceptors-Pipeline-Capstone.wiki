@@ -1,3 +1,5 @@
+> **Current integrated checkpoint, December 1:** PRs #45–#54 are merged. Use the [canonical report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/final-reproduction-report.md), [current speaking plan](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/team-presentation-handoff.md), [contribution log](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/CONTRIBUTIONS.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md). Configuration #28 and results documentation #41 are closed. Proposed talk/demo is 13 minutes including a three-minute demo, awaiting agreement/rehearsal. Individual confirmations, independent verification, export and final submission remain open. Earlier dated planning/audits below are history, not current merge blockers or personal attestations.
+
 # Risks and Instructor Questions
 
 This page tracks potential issues that could affect the completion of the capstone project and questions that may need clarification from the instructor.
