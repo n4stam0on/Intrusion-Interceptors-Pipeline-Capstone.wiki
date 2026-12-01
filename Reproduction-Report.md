@@ -1,3 +1,11 @@
+> **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
+
+[Current repository evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/model-completion.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md).
+
+## Historical November 17 snapshot
+
+The material below preserves the earlier audit. References to open PRs, missing saved artifacts and unmerged code describe that snapshot, not current status. Use the December 1 update above and linked main-branch documents for current instructions.
+
 # XMID-MQTT Random Forest Bi-flow Reproduction Report
 
 **Evidence cutoff: November 17, 2026. Status: verified-progress report; final integration and independent teammate acceptance pending.**
