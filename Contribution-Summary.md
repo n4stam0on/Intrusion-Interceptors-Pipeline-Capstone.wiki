@@ -1,3 +1,7 @@
+> **December 1 integration update:** PRs #46, #49/#45, #48 and #47 are merged. Main commit `a3202c1ef57096ba539d870f68247d457b71059f` passed ten AI-run unit tests, the full-data verifier (95,120 train / 23,781 test / 27 features), and an RF retraining at 99.941129% with 14 errors. Saved predictions, a labeled matrix and SHAP/LIME provenance are in the repository. The coordinator reports teammate verification complete, but its dated evidence still needs linking. Human rehearsal and final contribution confirmations remain open.
+
+[Current repository evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/model-completion.md) and [remaining checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md).
+
 # Contribution Summary
 
 The Intrusion Interceptors team uses individual commits. Credit follows the person who performs and pushes the work. Detailed dated entries belong in the repository's `CONTRIBUTIONS.md`; this page summarizes major work without replacing the commit history.
@@ -8,12 +12,12 @@ The Intrusion Interceptors team uses individual commits. Credit follows the pers
 |---|---|---|---|
 | Nastassja Monreal | n4stam0on | Project Coordinator and Documentation Lead | Repository/project organization; issue and milestone coordination; dataset/paper scope corrections; Wiki synchronization; dataset-access, environment, preprocessing-decision, methodology, and README documentation in PR #47 |
 | Kien Nguyen | mvpmvpmvpmvpmvp | Dataset and Preprocessing Lead | Dataset inspection and verification; five-file Bi-flow validation; preprocessing pipeline; leakage controls; 80/20 split; regression tests; final handoff verification and training-only constant-feature correction in PRs #5, #16, and #46 |
-| Mia Gonzalez | msgonza4 | Evaluation and Results Lead | Evaluation plan, baseline/per-class results and dashboard deliverables in open PR #48; documented Windows App Control-blocked independent review attempt on #46, not a successful verification |
+| Mia Gonzalez | msgonza4 | Evaluation and Results Lead | Evaluation plan, baseline/per-class results and dashboard deliverables in merged PR #48; documented Windows App Control-blocked independent review attempt on #46, not a successful verification |
 | Yassin Khodir | YassinKhodir | Model Implementation Lead | Random Forest training/evaluation; 99.9411% reproduced result; clean-environment retraining; SHAP and LIME outputs; port ablation; generalization assessment in PR #45 |
 
 ## Current Documentation Work
 
-PR #47 contains five documentation commits by Nastassja Monreal:
+PR #47 merged the documentation work coordinated by Nastassja Monreal:
 
 - verified dataset access and inventory;
 - clean Python environment/setup guide;
@@ -33,7 +37,7 @@ Seven Wiki pages were synchronized on November 13, 2026 to correct the Random Fo
 
 ## Remaining Contribution Records
 
-- Updated four-member contribution records are present in open PR #47; review and integrate those records rather than treating them as already merged.
+- Four-member contribution records merged in PR #47. Codex-assisted completion work is separately disclosed in CONTRIBUTIONS.md; each member must still verify their own entry.
 - Mia's #48 evaluation deliverables and blocked #46 attempt are now recorded in this Wiki; final individual confirmation remains outstanding.
 - Add final presentation, clean-checkout, review, and demonstration work after completion.
 - Perform a final audit before submission.
