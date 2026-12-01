@@ -1,6 +1,4 @@
-> **Coordinator alignment:** [PR #53 consolidated repository report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/53) remains the primary report source. [PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) is stacked on #53 and supplements it with clean Windows execution and the full-paper findings below. Review #53 first, then #54.
-
-> **Current December 1 report; final team review pending.** [PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) contains the Windows filename fix, recorded clean-checkout execution and source documents. The fix is proposed for review, not merged. Independent teammate evidence and final presentation/submission gates remain open. [Historical snapshots](Reproduction-Report-Historical-Snapshots) retain earlier dated status.
+> **Current integrated checkpoint, December 1:** PRs #53/#54 are merged. The [canonical repository report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/final-reproduction-report.md) remains the main narrative. Main c31d10d passed all 12 tests. The clean Windows recording executed source 6bdf5cb in 97.969 seconds excluding installation. Independent teammate evidence, owner/member confirmations, slide export and human rehearsal remain pending. [Historical snapshots](Reproduction-Report-Historical-Snapshots) preserve earlier states.
 
 # XMID-MQTT Random Forest Bi-flow reproduction report
 
@@ -16,7 +14,7 @@ to Linear SVM. The purpose is a transparent, repeatable reproduction study,
 including an honest account of mismatches, rather than a deployed detector.
 
 Paper: [DOI 10.1007/s10207-025-01036-w](https://doi.org/10.1007/s10207-025-01036-w).
-The [full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md) records precise locations and
+The [full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/paper-parameter-review.md) records precise locations and
 the fingerprint of the supplied 22-page source PDF.
 
 ## Dataset, labels and preparation
@@ -84,9 +82,8 @@ in `results/reference_baseline/`.
 
 ## Reproducibility and execution evidence
 
-PRs #46, #49/#45, #48, #47, #50, #51 and #52 are merged. The integrated source
-at `1791a8d` has **12 tests**: the earlier six data tests plus model/XAI and
-recording tests. [December 1 saved evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md)
+PRs #45–#54 are merged. Post-merge source `c31d10d` passed **12 tests**: the earlier six data tests plus model/XAI and
+recording tests. [December 1 saved evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/results/kien-dec1-verification/README.md)
 records passing tests, repeated real-data rebuilds, six logical hashes matching
 the saved baseline, RF results and matched SHAP/LIME provenance.
 
@@ -96,12 +93,13 @@ environment. The older Python 3.11 lockfile and data-only constraints are
 separate historical environments. Do not combine their dependency files or
 assume model/NPZ bytes are identical across versions; compare logical hashes.
 
-Windows revealed that main tracks both `Requirements.txt` and `requirements.txt`.
-The case collision makes a fresh Windows checkout dirty. The review branch
-removes the obsolete uppercase file and retains the existing lowercase pins.
+The earlier Windows checkout exposed both `Requirements.txt` and `requirements.txt`.
+Merged PR #54 removes the obsolete uppercase file and retains lowercase pins,
+fixing the case collision.
 The initial recording honestly records the dirty state; the corrected clean
 checkout run at `6bdf5cb` passes all eight commands with a clean working tree.
-Its command recording and outputs are in the saved evidence. Independent teammate successful-run evidence remains to be linked in
+Its eight-command recording took 97.969 seconds excluding installation; its
+source revision remains distinct from the evidence publication commit. Independent teammate successful-run evidence remains to be linked in
 #19; Mia's blocked Windows pandas import is not a pass. AI-run evidence does not
 substitute for that teammate's attestation.
 
@@ -141,6 +139,6 @@ independent-capture experiment is required to test generalization.
 
 Nastassja coordinates documentation/presentation; Kien prepares and verifies data;
 Yassin implements RF/SHAP/LIME; Mia evaluates and documents results. Follow-up
-changes and AI assistance are attributed in [CONTRIBUTIONS.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/CONTRIBUTIONS.md).
-Each member still needs to confirm their own record. See the [final audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/final-audit-dec1.md)
+changes and AI assistance are attributed in [CONTRIBUTIONS.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/CONTRIBUTIONS.md).
+Each member still needs to confirm their own record. See the [final audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/final-audit-dec1.md)
 for the December 3 slot, remaining deck/rehearsal, dashboard and submission checks.
