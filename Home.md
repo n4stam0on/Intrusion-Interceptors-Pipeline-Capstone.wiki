@@ -1,3 +1,5 @@
+> **December 3 final status:** The final 13-slide deck is in the repository ([presentation folder](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/tree/main/presentation), merged #61 and #62). Kien re-ran the full current pipeline from a fresh clone on December 2 (merged #60): 16 tests, 95,120 train / 23,781 test / 27 features, Random Forest **99.9411%** (14 errors), SHAP and LIME. Mia's independent Colab verification (December 2) is linked in #19. The result measures performance within this dataset's random 80/20 split, not on new networks ([generalization limitations](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/generalization-limitations.md)). Presentation: December 3, 3:20 PM, G014. The notes below are earlier checkpoints kept for the record.
+
 > **Latest integrated checkpoint:** PRs #45–#54 are merged. Main c31d10d passed 12 tests; the clean Windows recording at source 6bdf5cb took 97.969 seconds excluding installation. [Canonical report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/final-reproduction-report.md). Historical ten-test snapshots below retain their original source/date. Current human review, export and rehearsal gates remain open.
 
 > **December 1:** [Current reproduction report](Reproduction-Report), [merged PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54), and [remaining work](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/docs/submission-readiness.md). Final slot: **December 3, 3:20 PM, G014; 20 minutes including setup/Q&A/disconnect.**
@@ -24,7 +26,9 @@ The **99.16% Bi-flow** value in Table 3 belongs to **Linear SVM**, not Random Fo
 - Dataset, environment, preprocessing-decision, and methodology documentation are merged in [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47)
 - Recorded team Random Forest result: **99.9411%**
 - Evaluation plan, baseline report and dashboard deliverables are merged in [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48)
-- [Consolidated reproduction report](Reproduction-Report) updated December 1: PRs #53/#54 merged, clean Windows backup saved; independent teammate evidence and final human delivery checks remain pending
+- [Consolidated reproduction report](Reproduction-Report) updated December 1: PRs #53/#54 merged, clean Windows backup saved
+- Independent teammate verification (Mia, Colab, December 2) and a fresh-clone re-run of the full pipeline (Kien, December 2, #60) completed
+- Final 13-slide deck added to the repository on December 3 (#61, #62); contribution confirmations are tracked in #38
 
 ## Reproduction Scope
 
